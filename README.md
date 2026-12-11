@@ -8,6 +8,7 @@ Backend engineer at [Ninja](https://ananinja.com), a Saudi on-demand delivery co
 
 - **Store CCTV platform:** a recording and live-streaming platform for 1,000+ cameras across dozens of stores, with live view, playback, a cloud archive and health alerts in the internal portal. Migrated the whole estate in a day with 6x less CPU and 19x less memory on the same hardware.
 - **AI customer-support agent in production:** I own the LLM agent that answers real customers in chat, end to end: tool use and guardrails, prompt and guidance changes, daily review of live conversations, and its release pipeline. Built with agentic development: coding agents plan, implement and verify the work under my own rules and review gates.
+- **Order Care agent in production:** a Go service that profiles every order from placement, flags delays and picking problems early, and reads support cases with an LLM so the care team can act sooner.
 - **Audit-log anomaly detection:** an ML pipeline over 20M+ daily audit events with per-user baselines (LSTM and Isolation Forest), LLM triage, and a deterministic weekly report with reviewer sign-off.
 - **IT platform service, built from zero:** Terraform, Kubernetes and GitHub Actions, then its release train: about 200 feature PRs in under 6 months.
 - **Multi-factor authentication** for internal apps: face biometrics plus SMS and email OTP, driven by a configurable rule engine.
