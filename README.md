@@ -2,17 +2,18 @@
 
 Kotlin/JVM and Go engineer. I work on AI agents, MCP, guardrails, Gulf e-invoicing and PII.
 
-## At my day job
+## At work: Ninja
 
-Backend engineer at a Saudi tech company (name kept private). Selected work:
+Backend engineer at [Ninja](https://ananinja.com), a Saudi on-demand delivery company. My biggest projects there:
 
-- Built a CCTV recording and live-streaming platform for 1,000+ cameras across dozens of sites, then migrated the whole estate in a day with 6x less CPU and 19x less memory on the same hardware.
-- Built an anomaly-detection pipeline over 20M+ daily audit events: per-user baselines, an LSTM and Isolation Forest ensemble, LLM triage, and a deterministic weekly report with reviewer sign-off.
-- Built a platform service from zero (Terraform, Kubernetes, GitHub Actions) and ran its release train: about 200 feature PRs in under 6 months.
-- Network observability for remote sites: diagnostics, a live dashboard and device discovery.
-- Governed access approval: requests, ordered e-signature approvals, versioned PDF records and automatic role provisioning.
-- Multi-factor authentication across internal apps: face biometrics plus SMS and email OTP, driven by a configurable rule engine.
-- About 1,200 PRs across 40+ repos since 2025, and I ship my own releases to production.
+- **Store CCTV platform:** a recording and live-streaming platform for 1,000+ cameras across dozens of stores, with live view, playback, a cloud archive and health alerts in the internal portal. Migrated the whole estate in a day with 6x less CPU and 19x less memory on the same hardware.
+- **Audit-log anomaly detection:** an ML pipeline over 20M+ daily audit events with per-user baselines (LSTM and Isolation Forest), LLM triage, and a deterministic weekly report with reviewer sign-off.
+- **IT platform service, built from zero:** Terraform, Kubernetes and GitHub Actions, then its release train: about 200 feature PRs in under 6 months.
+- **Multi-factor authentication** for internal apps: face biometrics plus SMS and email OTP, driven by a configurable rule engine.
+- **Governed access approval:** requests, ordered e-signature approvals, versioned PDF records and automatic role provisioning.
+- **Network observability** for stores: diagnostics, a live dashboard and device discovery.
+
+About 1,200 PRs across 40+ repos since 2025, and I ship my own releases to production.
 
 ## Merged upstream
 
