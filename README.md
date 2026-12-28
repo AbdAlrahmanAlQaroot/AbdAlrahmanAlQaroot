@@ -19,16 +19,22 @@ About 1,200 PRs across 40+ repos since 2025, and I ship my own releases to produ
 
 ## Merged upstream
 
-[jawata-mcp](https://github.com/haraldwegner/jawata-mcp) (Java code-intelligence MCP server), 8 merged PRs: [#100](https://github.com/haraldwegner/jawata-mcp/pull/100), [#101](https://github.com/haraldwegner/jawata-mcp/pull/101), [#102](https://github.com/haraldwegner/jawata-mcp/pull/102), [#104](https://github.com/haraldwegner/jawata-mcp/pull/104), [#105](https://github.com/haraldwegner/jawata-mcp/pull/105), [#106](https://github.com/haraldwegner/jawata-mcp/pull/106), [#107](https://github.com/haraldwegner/jawata-mcp/pull/107), [#108](https://github.com/haraldwegner/jawata-mcp/pull/108).
+102 pull requests merged into other people's public projects in the last year ([full list](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbdAlrahmanAlQaroot+-user%3AAbdAlrahmanAlQaroot+-org%3Aananinja&type=pullrequests)). A few of them:
 
-- Setup docs, MyBatis mapper rename, bounded-column store fix, quality-issue sweep output and detector fixes, access policy for configured projects.
+- [openapi-generator #26244](https://github.com/OpenAPITools/openapi-generator/pull/26244): fixed Dart code that did not compile for optional lists, sets and maps.
+- [go-swagger #3688](https://github.com/go-swagger/go-swagger/pull/3688): fixed generated CLI code that did not build when tag names clashed with imported packages.
+- [fasthttp #2788](https://github.com/valyala/fasthttp/pull/2788): an invalid `Write` count now returns an error instead of risking a later panic.
+- [mcp-go #1466](https://github.com/mark3labs/mcp-go/pull/1466): pending SSE requests now fail when the stream ends.
+- [gortex #3267](https://github.com/zzet/gortex/pull/3267): stopped `inline_symbol` from writing wrong or unparsable code.
+- [apispec #1000](https://github.com/ehabterra/apispec/pull/1000): the generated spec respects a declared `Content-Type` in gin and echo handlers.
+- [openHAB add-ons #22991](https://github.com/openhab/openhab-addons/pull/22991): the free@home bridge no longer stays offline after its settings are saved again.
+- jawata-mcp (Java code-intelligence MCP server), 8 merged PRs.
 
 ## Open PRs under review
 
 Not merged yet.
 
 - [spring-projects/spring-ai #7606](https://github.com/spring-projects/spring-ai/pull/7606): score metric option for the Bedrock knowledge base store
-- [mark3labs/mcp-go #1466](https://github.com/mark3labs/mcp-go/pull/1466): fail pending SSE requests when the stream ends
 - [JetBrains/koog #2347](https://github.com/JetBrains/koog/pull/2347): skip automatic checkpoints in forked parallel node contexts
 - [data-privacy-stack/presidio #2594](https://github.com/data-privacy-stack/presidio/pull/2594): Saudi VAT number recognizer and Arabic-Indic digit normalizer
 - [theagentrouter/agent-router #3209](https://github.com/theagentrouter/agent-router/pull/3209): scope QuotaPolicy stream-done actions to their own model's rate limit override
